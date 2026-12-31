@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "romaskovayadolina.aternos.me:24588",
+    "port": 24588,
     "version": "",
     "try-creative": false
   },
